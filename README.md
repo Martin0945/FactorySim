@@ -1,6 +1,6 @@
 # Factory Simulation
 
-A factory simulation application developed as part of a university team project. The system models manufacturing processes, production lines, machine operations, resource management and factory maintenance.
+A factory simulation application developed as a team semester project for the Object-Oriented Design and Modeling course (OMO) at CTU FEL. The system models manufacturing processes, production lines, machine operations, resource management and factory maintenance.
 
 The factory simulates the production of electric scooters and mobile phones across two production lines.
 
@@ -28,8 +28,8 @@ The project demonstrates several object-oriented design patterns:
 
 ## Tech Stack
 
-- Java
-- Spring Boot
+- Java 21
+- Spring Boot 3
 - Maven
 - Lombok
 - SnakeYAML
@@ -47,7 +47,7 @@ The project is organized into four Maven modules:
 
 ### Prerequisites
 
-- JDK 23
+- JDK 21 or newer
 - Maven
 - IntelliJ IDEA (recommended)
 
@@ -70,7 +70,5 @@ The project is organized into four Maven modules:
 
 ## Team
 
-Developed as a university team project in collaboration with:
-
-- `macham29`
+- Martin Machan ([@Martin0945](https://github.com/Martin0945))
 - `gruncmax`
